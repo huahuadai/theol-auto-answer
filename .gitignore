@@ -1,0 +1,10 @@
+# 本地备份、保存的测试页面、页面资源目录、日志和系统文件不要提交
+*.zip
+*.log
+*.html
+*.htm
+*.mhtml
+*_files/
+node_modules/
+.DS_Store
+Thumbs.db
